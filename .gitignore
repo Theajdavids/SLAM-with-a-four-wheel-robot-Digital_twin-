@@ -1,0 +1,100 @@
+# ==========================================
+# ROS 2 Workspace Directories
+# ==========================================
+build/
+install/
+log/
+
+# ==========================================
+# C++ / Compiled Binaries
+# ==========================================
+*.o
+*.a
+*.so
+*.out
+*.app
+*.gch
+*.d
+*.exe
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==========================================
+# ROS Specific / Data Files
+# ==========================================
+# Ignore recorded bag files
+*.db3
+*.bag
+*.active
+metadata.yaml
+
+# Ignore rviz backups/configs if they are auto-generating in workspace
+*~rviz*
+
+# ==========================================
+# IDEs and Text Editors
+# ==========================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# CLion / IntelliJ
+.idea/
+cmake-build-*/
+
+# Vim / Emacs
+*~
+*.swp
+*.swo
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+
+# ==========================================
+# OS Generated Files
+# ==========================================
+# Linux
+*~
+.directory
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ==========================================
+# Miscellaneous
+# ==========================================
+*.log
+tmp/
+temp/
